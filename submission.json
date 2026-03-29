@@ -1,0 +1,6 @@
+{
+  "prompt": "A hyper-realistic scene of a student obsessively memorizing a single textbook page filled with scribbles while ignoring a vast library around them, walls covered with identical notes, repeated patterns everywhere, narrow focus, cluttered desk, dim lighting, symbolic of memorization without general understanding, no text, no diagrams, no labels, realistic photography style",
+  "model": "Gemini Image Generation",
+  "concept": "overfitting",
+  "metaphor": "A student memorizing one page while ignoring a whole library represents a model learning training data perfectly but failing to generalize."
+}
